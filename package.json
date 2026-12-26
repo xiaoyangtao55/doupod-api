@@ -1,0 +1,19 @@
+{
+  "name": "doupod-api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "豆荚商店的个人后端：解析豌豆荚公开页面，为 Android 客户端提供搜索、详情、历史版本与下载跳转接口",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "express": "^4.21.2"
+  }
+}
